@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telegram AA Bridge</string>
+    <string name="channel_messages">Car message copies</string>
+    <string name="channel_status">Bridge status</string>
+</resources>

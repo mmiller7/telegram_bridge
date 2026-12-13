@@ -1,0 +1,3 @@
+# Copy this file to local.properties and point sdk.dir at your Android SDK.
+# Example: sdk.dir=/home/you/Android/Sdk
+sdk.dir=/path/to/Android/Sdk

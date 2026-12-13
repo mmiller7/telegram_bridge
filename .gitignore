@@ -1,0 +1,31 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+
+# Local machine configuration
+local.properties
+
+# Signing material — never commit
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Build artifacts. Keep the versioned release APK, ignore other APKs.
+*.apk
+!Telegram-AA-Bridge-v*.apk
+*.aab
+*.ap_
+*.log
+
+# Screenshots and OS noise
+photo_*.jpg
+photo_*.png
+.DS_Store
+Thumbs.db
